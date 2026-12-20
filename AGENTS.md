@@ -41,3 +41,6 @@ charts, images.
 
 Publishes a GitHub release zip **and** a NuGet package; AgentBridge ships it in every release and
 AIOffice builds it into `Tools/DocumentTool` on every dev build.
+
+Publish the `v*` tag (GitHub Release zip) before any host release that must ship it: hosts take
+the latest published zip at build time and the updater replaces `Tools/DocumentTool/` with it.
